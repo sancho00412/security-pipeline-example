@@ -1,0 +1,16 @@
+{
+  "name": "security-pipeline-example-app",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node -e \"console.log('no tests')\"",
+    "lint": "eslint app --format html -o eslint_report.html"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.47.0"
+  }
+}
